@@ -763,7 +763,7 @@ function NetworkOnly({ dataType = 'biotech', exploreMode = false }) {
     
     // For LinkedIn, use a public URL if we're on localhost
     const linkedInUrl = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' 
-      ? 'https://benj-sic.github.io/atlanta-biotech-network/' 
+      ? `https://benj-sic.github.io/atlanta-biotech-network/${dataType}` 
       : cleanShareUrl;
     
     const twitterShareText = dataType === 'tech' 
