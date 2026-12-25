@@ -1,0 +1,43 @@
+{
+  "name": "atlanta-biotech-network",
+  "version": "1.0.0",
+  "description": "Interactive full-screen visualization and analysis of Atlanta's biotech ecosystem",
+  "homepage": "https://benj-sic.github.io/atlanta-biotech-network",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "d3": "^7.8.5",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^7.8.0",
+    "react-scripts": "5.0.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "node scripts/inject-git-date.js && node scripts/calculate-optimal-zoom.js && react-scripts build",
+    "test": "react-scripts test",
+    "inject-git-date": "node scripts/inject-git-date.js",
+    "calculate-optimal-zoom": "node scripts/calculate-optimal-zoom.js"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
